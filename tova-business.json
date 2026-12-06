@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-06T23:22:46.381Z",
+  "slug": "rasanfitness",
+  "name": "Rasan Fitness",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+642102585089",
+    "email": "getfit@rasanfitness.com",
+    "address": "22 Larissa Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/549988368198659",
+    "instagram": "https://www.instagram.com/rasanfitness",
+    "tiktok": "https://www.tiktok.com/@rasandeepfitness",
+    "youtube": "https://www.youtube.com/channel/UCczBTzfp0qxi4J3ZfiytJWw"
+  },
+  "about": {
+    "overview": "A simple, time-saving fitness program designed to get real results. Personalized plans, 1-on-1 Support, and long-term success.",
+    "tagline": "Rasan Fitness",
+    "services": [
+      "Transform your body & change your life",
+      "Real People, Real Results",
+      "Struggling to get in shape?",
+      "Meet the Trainer",
+      "Why Choose Rasan Fitness",
+      "Personal Coaching"
+    ]
+  },
+  "before": {
+    "url": "https://rasanfitness.com/",
+    "domain": "rasanfitness.com",
+    "finalUrl": "https://rasanfitness.com/",
+    "title": "Rasan Fitness – Your Personal Coach",
+    "pages": 5,
+    "score": 51,
+    "assessedAt": "2026-12-06T11:11:19.972Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "broken-links",
+        "title": "Broken links",
+        "evidence": "1 of 3 checked links fail, e.g. https://rasanfitness.com/getfit@rasanfitness.com."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "22 of 24 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/rasan-fitness/",
+    "repoUrl": "https://github.com/tova-studio/rasan-fitness",
+    "generator": "claude",
+    "accent": "#1ea0c3",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-06T23:22:46.381Z"
+  }
+}
